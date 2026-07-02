@@ -1,0 +1,32 @@
+# Python environments
+venv/
+venv311/
+venv313/
+eval_env/
+__pycache__/
+
+# Output and temp files
+*.wav
+*.mp3
+output.txt
+translation.txt
+final_output.txt
+tamil.txt
+need.txt
+long_hindi.txt
+
+# Generated figures and results
+confusion_matrix.png
+output/
+
+# Binaries and large model files
+# Uncomment these if they exceed 100MB or if you don't want them tracked
+# models/
+# piper/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo

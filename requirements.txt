@@ -1,0 +1,8 @@
+faster-whisper
+transformers
+sentencepiece
+torch
+soundfile
+scipy
+gtts
+sounddevice
